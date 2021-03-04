@@ -1,6 +1,6 @@
 Raw output:
 * [TherGas](https://github.com/blurock/JThermodynamics/wiki/TherGas:%22ch3-ch2-ch3%22)
-* [JThermodynamics:"ch3/ch2/ch3"](JThermodynamics:"ch3/ch2/ch3")
+* [JThermodynamics](JThermodynamics-propane)
 
 
 'propane',ch3/ch2/ch3, -25.12,  64.45,  17.75,  22.68,  27.05,  30.88,  37.15,  41.87   0.00,   0.00,   0.00,   0.00,   0.00,   0.00,   0.00,   0.00,   0.00
