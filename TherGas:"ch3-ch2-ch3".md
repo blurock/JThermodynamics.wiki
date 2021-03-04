@@ -23,7 +23,7 @@ Thermodynamic Dependence of Molecule
 
 'propane',ch3/ch2/ch3, -25.12,  64.45,  17.75,  22.68,  27.05,  30.88,  37.15,  41.87   0.00,   0.00,   0.00,   0.00,   0.00,   0.00,   0.00,   0.00,   0.00
 
-<\blockquote>
+</blockquote>
 
 
 <blockquote>
@@ -287,4 +287,4 @@ Thermodynamic Dependence of Molecule
                 `*             *             *             *             *`
                 `*********************************************************`
                 `*             *             *             *             *`
-<\blockquote>
+</blockquote>
