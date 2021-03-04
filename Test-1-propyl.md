@@ -51,23 +51,29 @@ __JThermodynamics__
 
 <pre>
 BensonThermodynamicBase:	Reference: 'ExternalSymmetry-C(B1)(B1)(B2)(B2) (2.0)'
+H298:  -0.00 S298:   1.38
+BensonThermodynamicBase:	Reference: 'Hydrogen Radical'
+H298: -52.10 S298:   0.00
+BensonThermodynamicBase:	Reference: 'InternalSymmetry-B(B1)(B2)(B2) (2)'
 H298:   0.00 S298:  -1.38
+BensonThermodynamicBase:	Reference: 'InternalSymmetry-B(B1)(B2)(B2)(B2) (3)'
+H298:   0.00 S298:  -2.18
 BensonThermodynamicBase:	Reference: 'InternalSymmetry-B(B1)(B2)(B2)(B2) (9)'
-H298:   0.00 S298:  -4.36
+H298:  -0.00 S298:   4.36
 
 Molecule Symmetry
-Internal Symmetry: 9
-External Symmetry: 2
-Optical  Symmetry: 1
+Internal Symmetry: 9/6
+External Symmetry: 2/1
+Optical  Symmetry: 1/1
 </pre>
 
-|          | TherGas | JThermodynamics | total |
+|           | TherGas M/R| JThermodynamics M/R| total |
 |---------- |:-------:|:------:|:------:|
-| Internal| 9 | 9 | -4.36 |
-| External | 2 | 2 | -1.38 |
-| Optical | 1 | 1 | -5.74 |
+| Internal| 9/6 | 9       | 4.36-1.38-2.18=0.8 |
+| External | 2/1 | 2/1    | 1.38 |
+| Optical | 1/1 | 1/1     | 0.0 |
 
-Total symmetry contribution -11.48
+Total entropy symmetry contribution 0.8+1.38 = 2.18
 
 # Vibrational
 
@@ -115,11 +121,11 @@ H298:   0.00 S298:  -0.04 [  300.0, -0.27] [  400.0, -0.89] [  500.0, -1.65] [  
 __JThermodynamic Contribution Summary__
 | Vibration |  Count | Frequency | Entropy | Cp(300) | Cp(1500) |
 | :--------------------- :| --------- | ------ | -------------|  -------------|  -------------| 
-| CCHPrimary(rk)-Bend | -2 | 1150.0	|  -0.09| | 
-| CCHPrimary(tw)-Bend |  2  | 1150.0	| 0.09 | |
-| CH-Stretch     |    -3+2=-1 |  3100.0|  0.00-0.00=0.00 | |
-| CHH-Bend |-3.0 | 1450.0	| 0.01-0.04=-0.03 | |
-
+| CCHPrimary(rk)-Bend | -2 | 1150.0	  |  -0.09            | -0.49         |  -3.59 |
+| CCHPrimary(tw)-Bend |  2  | 1150.0	  | 0.09              |0.49           | 3.59 |
+| CH-Stretch          | -3+2=-1 |  3100.0 |  0.00-0.00=0.00   |0.00-0.00=0.00 | 1.99-2.99=-1.0 |
+| CHH-Bend            | -3.0 | 1450.0	  | 0.01-0.04=-0.03   |0.09-0.27=-0.18| 1.69-5.08= -3.39 |
+| Total               | -4   |            | -0.03             | -0.18         |  -4.39            |
 <pre>
 Element                         count   frequency
 ( c    /  c    /  h  )tw           2       1150
@@ -130,23 +136,39 @@ Element                         count   frequency
 ( c    /  h  )                    -1       3100
 </pre>
 
+# Disassociation Energy
+JThermodynamic
+<pre>
+BensonThermodynamicBase:	Reference: 'Disassociation Energy From: n-c3h7(*)'
+H298: 100.90 S298:   0.00
+</pre>
+TherGas
+<pre>
+Disassociation:  n-c3h7(*)        100.90
+</pre>
+
+# Radial
+<pre>
+BensonThermodynamicBase:	Reference: 'Hydrogen Radical'
+H298: -52.10 S298:   0.00
+</pre>
+
 # totals
 __Enthalpy__
-|                | Benson | Symmetry |  total |
-|--------------- |:-------:|:------:|:------:|
-| TherGas        | -25.126   | -11.48  | -25.12  |
-| JThermodynamics| -25.02    | -11.48  |  -25.02 |
-| Difference     | -0.106    | 0.0     | -0.1    |
+|                | Benson | Symmetry |Disassoc |H-Radical |  total |
+|--------------- |:-------:|:------:|:------:|:------:|
+| TherGas        | -25.126   | -11.48  | 100.90 | -52.10 | -25.12  |
+| JThermodynamics| -25.02    | -11.48  | 100.90 |  -52.10 | -25.02 |
+| Difference     | -0.106    | 0.0     |  0.0   |   0.0  |  -0.1    |
 
 __Entropy__
-|                | Benson | Symmetry | Symmetry | Vibration | total |
-|--------------- |:--------:|:-------:|:------:|:------:|:-------:|
-| TherGas        | 70.203   | -11.48  |        |        | 64.45   |
-| JThermodynamics| 70.23    | -11.48  |        |        | 64.49   |
-| Difference     |  0.027   | 0.0     |        |        | 0.04    |
+|                | Benson | Symmetry | Vibration | Spin | total |
+|--------------- |:--------:|:-------:|:------:|:------:|:------:|
+| TherGas        | 70.203   |  2.18  | -0.03  | 1.38    | 73.73   |
+| JThermodynamics| 70.23    |  2.18  | -0.03 |  1.38    | 73.76   |
+| Difference     |  0.027   |  0.00  | -0.00  | 0.0     | 0.03    |
+
+JThermodynamics: 73.76
+TherGas:         64.45
 
 
-
-
-
-Total entropy: 70.23-5.74= 64.49
