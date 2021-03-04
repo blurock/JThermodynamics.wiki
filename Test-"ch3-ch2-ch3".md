@@ -1,5 +1,5 @@
 Raw output:
-* [TherGas](TherGas:%22ch3-ch2-ch3%22)
+* [TherGas](TherGas:"ch3 ch2 ch3")
 [TherGas:"ch3 ch2 ch3"](TherGas:"ch3 ch2 ch3")
 * [JThermodynamics:"ch3/ch2/ch3"](JThermodynamics:"ch3/ch2/ch3")
 
