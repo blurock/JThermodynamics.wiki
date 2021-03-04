@@ -162,7 +162,7 @@ __Enthalpy__
 | Difference     | -0.106    |  0.0   |   0.0  |  -0.106 |
 
 * JThermodynamics: 23.78
-* TherGas: -25.12
+* TherGas:         23.68
 
 __Entropy__
 |                | Benson | Symmetry | Vibration | Spin | total |
@@ -171,7 +171,12 @@ __Entropy__
 | JThermodynamics| 70.23    |  2.18  | -0.03 |  1.38    | 73.76   |
 | Difference     |  0.027   |  0.00  | -0.00  | 0.0     | 0.03    |
 
-* JThermodynamics: 73.76
-* TherGas:         64.45
+* JThermodynamics: 73.76  (
+* TherGas:         67.85  
+* 67.85 -  70.23  = -2.38    
+* -2.38+2.18=0.2
+* -2.38+1.38= 1 
+* Difference:       5.91
+
 
 
