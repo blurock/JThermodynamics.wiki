@@ -1,6 +1,5 @@
 Raw output:
-* [TherGas](TherGas:"ch3 ch2 ch3")
-[TherGas:"ch3 ch2 ch3"](TherGas:"ch3 ch2 ch3")
+* [TherGas](https://github.com/blurock/JThermodynamics/wiki/TherGas:%22ch3-ch2-ch3%22)
 * [JThermodynamics:"ch3/ch2/ch3"](JThermodynamics:"ch3/ch2/ch3")
 
 
