@@ -8,14 +8,11 @@ Raw output:
 ==Benson==
 |+ TherGas Benson Contribution
 |-
-! Benson !! Count !! Enthalpy !! Entropy !! Cp
-|-
-| c-(h)/3-(c)|| 2 || Example || Example ||
-|-
-| c-(h)/2-(c)/2 || 1 || Example || Example ||
-|-
-| Total|| || Example || Example ||
-|
+| Benson || Count || Enthalpy || Entropy || Cp |
+| c-(h)/3-(c)|| 2 || Example || Example || Example |
+| c-(h)/2-(c)/2 || 1 || Example || Example || Example |
+| Total|| || Example || Example || Example |
+
 
 |+ TherGas Benson Contribution
 |-
