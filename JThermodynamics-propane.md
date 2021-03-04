@@ -1,32 +1,4 @@
 <pre>
-<?xml version="1.0" encoding="ISO-8859-1"?>
-<molecule id="m1" xmlns="http://www.xml-cml.org/schema">
-  <atomArray>
-    <atom id="a0" elementType="C" formalCharge="0"/>
-    <atom id="a1" elementType="H" formalCharge="0"/>
-    <atom id="a2" elementType="H" formalCharge="0"/>
-    <atom id="a3" elementType="H" formalCharge="0"/>
-    <atom id="a4" elementType="C" formalCharge="0"/>
-    <atom id="a5" elementType="H" formalCharge="0"/>
-    <atom id="a6" elementType="H" formalCharge="0"/>
-    <atom id="a7" elementType="C" formalCharge="0"/>
-    <atom id="a8" elementType="H" formalCharge="0"/>
-    <atom id="a9" elementType="H" formalCharge="0"/>
-    <atom id="a10" elementType="H" formalCharge="0"/>
-  </atomArray>
-  <bondArray>
-    <bond id="b1" atomRefs2="a1 a0" order="S"/>
-    <bond id="b2" atomRefs2="a2 a0" order="S"/>
-    <bond id="b3" atomRefs2="a3 a0" order="S"/>
-    <bond id="b4" atomRefs2="a4 a0" order="S"/>
-    <bond id="b5" atomRefs2="a5 a4" order="S"/>
-    <bond id="b6" atomRefs2="a6 a4" order="S"/>
-    <bond id="b7" atomRefs2="a7 a4" order="S"/>
-    <bond id="b8" atomRefs2="a8 a7" order="S"/>
-    <bond id="b9" atomRefs2="a9 a7" order="S"/>
-    <bond id="b10" atomRefs2="a10 a7" order="S"/>
-  </bondArray>
-</molecule>
 
 =========== Contributions ==============================
 BensonThermodynamicBase(c-(h)/3-(c)):	Reference: 'Benson20210129'
