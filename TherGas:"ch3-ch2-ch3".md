@@ -26,7 +26,7 @@ Thermodynamic Dependence of Molecule
 </pre>
 
 
-<blockquote>
+<pre>
 `messages sur les traitements des molecules detectees:                          `
   `-----------------------------------------------------                          `
                                                                                  
@@ -287,4 +287,4 @@ Thermodynamic Dependence of Molecule
                 `*             *             *             *             *`
                 `*********************************************************`
                 `*             *             *             *             *`
-</blockquote>
+</pre>
