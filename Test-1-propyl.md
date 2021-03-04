@@ -157,9 +157,12 @@ H298: -52.10 S298:   0.00
 __Enthalpy__
 |                | Benson | Symmetry |Disassoc |H-Radical |  total |
 |--------------- |:-------:|:------:|:------:|:------:|:------:|
-| TherGas        | -25.126   | -11.48  | 100.90 | -52.10 | -25.12  |
-| JThermodynamics| -25.02    | -11.48  | 100.90 |  -52.10 | -25.02 |
-| Difference     | -0.106    | 0.0     |  0.0   |   0.0  |  -0.1    |
+| TherGas        | -25.126   | 100.90 | -52.10 | 23.674  |
+| JThermodynamics| -25.02    | 100.90 | -52.10 |23.78    |
+| Difference     | -0.106    |  0.0   |   0.0  |  -0.106 |
+
+* JThermodynamics: 23.78
+* TherGas: -25.12
 
 __Entropy__
 |                | Benson | Symmetry | Vibration | Spin | total |
@@ -168,7 +171,7 @@ __Entropy__
 | JThermodynamics| 70.23    |  2.18  | -0.03 |  1.38    | 73.76   |
 | Difference     |  0.027   |  0.00  | -0.00  | 0.0     | 0.03    |
 
-JThermodynamics: 73.76
-TherGas:         64.45
+* JThermodynamics: 73.76
+* TherGas:         64.45
 
 
