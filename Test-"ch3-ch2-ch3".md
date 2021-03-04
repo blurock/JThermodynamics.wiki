@@ -14,26 +14,20 @@ Raw output:
 | Total             | 0.0    | 0.0    | 0.0    | 0.0   |
 
 
-|+ TherGas Benson Contribution
-|-
-! Benson !! Count !! Enthalpy !! Entropy !! Cp
-|-
-| c-(h)/3-(c)|| 2 || Example || Example ||
-|-
-| c-(h)/2-(c)/2 || 1 || Example || Example ||
-|-
-| Total|| || Example || Example ||
+|+ JThermodynamics Benson Contribution
+| Benson            | Count | Enthalpy | Entropy  |    Cp |
+| ----------------- |:-----:|:--------:|:--------:|:-----:|
+| c-(h)/3-(c)|| 2   | 0.0    | 0.0    | 0.0    | 0.0   |
+| c-(h)/2-(c)/2     | 0.0    | 0.0    | 0.0    | 0.0   |
+| Total             | 0.0    | 0.0    | 0.0    | 0.0   |
 |
-== Symmetry ≈≈
-|+ TherGas Symmetry
-|-
-! Type !! TherGas !! JThermodynamics 
-|-
-| Internal|| 1  ||
-|-
-| External || 1  ||
-|-
-| Optical || 1 ||
-|
+#Symmetry
+
+| Type !! TherGas !! JThermodynamics 
+|---------- |:------:|:------:|:------:|
+| Internal| 1 | 1 | 0.0 |
+| External | 1 | 1 | 0.0 |
+| Optical | 1 | 1 | 0.0 |
+
 
 Total contribution: Entropy = 
