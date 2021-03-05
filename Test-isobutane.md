@@ -176,11 +176,12 @@ __Entropy__
 
 * JThermodynamics: 73.7
 * TherGas: 69.641   
-* 69.641 -  74.22  = 4.579
-From p47 of thesis: Rotation: 3(1.5)=4.5
-* -2.38+2.18=0.2
-* -2.38+1.38= 1 
-* Difference:       5.91
+* 
+* TherGas(calc) - TherGas(from program) =  69.641 -  74.22  = 4.579
+From p47 of thesis: 
+     Rotation: 3(1.5)=4.5
+     Translation 3rln(m(r.)/m(rh)) = 3*R*ln(57/58) = 0.103
+
 
 
 
