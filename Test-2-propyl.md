@@ -115,6 +115,7 @@ __JThermodynamic Contribution Summary__
 | CCHSecondary(rk)-Bend         | -1   |  700.0  | -0.24   | -0.84 | -1.91 |
 | CH-Stretch                    | -2+1 |  700.0  | -0.24   | -0.84 | -1.91 |
 | Total                         |      |         | -0.50   | -1.78 | -5.47 |
+
 <pre>
               bends             nombre   frequence  
               -----             ------   ---------  
