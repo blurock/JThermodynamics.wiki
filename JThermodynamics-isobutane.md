@@ -1,6 +1,6 @@
 <pre>
 ========================================================
-Compute From Nancy Linear Form: -->ch3/c(ch3)(.)/ch3<--
+Compute From Nancy Linear Form: ch3/c(ch3)(.)/ch3
 -------------- Corrections --------------
 BensonThermodynamicBase(c-(h)/3-(c)):	Reference: 'Benson20210129'
 H298: -10.01 S298:  30.29 [  300.0,  7.74] [  400.0,  9.24] [  500.0, 10.62] [  600.0, 12.84] [  800.0, 14.59] [ 1000.0, 14.77] [ 1500.0, 17.58]
