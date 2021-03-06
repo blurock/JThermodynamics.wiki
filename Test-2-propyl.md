@@ -168,7 +168,7 @@ __Enthalpy__
 __Entropy__
 |                | Benson | Symmetry | Vibration | Spin | total |
 |--------------- |:--------:|:-------:|:-------:|:------:|:------:|:------:|
-| JThermodynamics| 70.23    |  -2.98  | -1.78  |  1.38    |  66.85 |
+| JThermodynamics| 70.230   |  -2.98  | -1.78  |  1.38    |  66.85 |
 | TherGas        | 70.203   |  -2.98  | -1.78  | 1.38     |  66.823 |
 | Difference     |  0.027   |  0.00   |  0.00  |  0.00    | 0.027   |
 
@@ -181,14 +181,21 @@ __Entropy__
 
 0.193-0.136= 0.057
 
-__Cp__
+__Cp300__
 |                | Benson | 
 |--------------- |:--------:|
 | JThermodynamics| 21.07    |
 | TherGas        | 17.77    |
-| Difference     |  0.027   | 
+| Difference     |  3.3   | 
 * TherGas(calc) - TherGas(from program) =  17.77 - 17.31   = 0.46
 
+__Cp1500__
+|                | Benson | 
+|--------------- |:--------:|
+| JThermodynamics| 44.92    |
+| TherGas        | 44.92    |
+| Difference     |  0.000   | 
+* TherGas(calc) - TherGas(from program) =  44.92 - 44.52   = 0.40
 
 
 
