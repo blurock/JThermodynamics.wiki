@@ -181,6 +181,7 @@ __Entropy__
 * 66.15 - 0.130 = 66.02
 * 66.02 - 64.54 = 1.48
 
+
 From p48 from thesis
 Sr = 67.5 (tabulated ch2h5oh) + Rln(2/3) + Rln2 -4.3 + 3 R ln(45/46)
 
