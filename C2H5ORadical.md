@@ -176,11 +176,19 @@ __Entropy__
 * JThermodynamics: 68.69 
 * TherGas:  64.54   
 * 
-* TherGas(calc) - TherGas(from program) =  66.15 -  64.54  = 0.161
+* TherGas(calc) - TherGas(from program) =  66.15 -  64.54  = 1.61
+* 3 R ln(RH/R.) = 3 (1.9872) ln(45.07/46.07) = -0.130 
+* 66.15 - 0.130 = 66.02
+* 66.02 - 64.54 = 1.48
 
-3 R ln(RH/R.) = 3 (1.9872) ln(45.07/46.07) = -0.130 
+From p48 from thesis
+Sr = 67.5 (tabulated ch2h5oh) + Rln(2/3) + Rln2 -4.3 + 3 R ln(45/46)
 
-0.161-0.130 = 0.031
+HO-inf: 4.6 cal/mol/K
+Barrier = ho-ch3 V=1 kcal/mol from Table A-19
+V/RT = 1000/2x300 = 1.6 = Sf-Sh = 0.3 cal/mol   value of 1/Qf (Table 
+
+
 
 __Cp300__
 |                | Benson | 
