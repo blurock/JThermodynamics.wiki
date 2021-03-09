@@ -1,2 +1,2 @@
 This is a wiki to progress of the JThermodynamics system.  
-[Single Molecule TherGas Tests](TherGasTests)
+[Single Molecule TherGas Comparison Tests](TherGasTests)
