@@ -3,3 +3,4 @@ These are the tests for single molecules  JThermodyanamics versus TherGas
 * [1-propyl](Test-1-propyl)
 * [2-isobutyl](Test-isobutane)
 * [2-propyl](Test-2-propyl)
+* [CH5O radical](CH5ORadical)
