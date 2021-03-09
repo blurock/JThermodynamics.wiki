@@ -118,7 +118,10 @@ liste des vibrations qui apparaissent par difference avec la molecule modele.
        ---------        ------   ---------  
    ( o    /  h  )         -1       3100 
 
+</pre>
+# Torsion
 
+<pre>
  liste des torsions,la valeur -1 indique une rotation
  les rotations sont traitees de maniere differente.
    
@@ -127,6 +130,8 @@ liste des vibrations qui apparaissent par difference avec la molecule modele.
     o    /  c            -1           0    
 
 </pre>
+
+
 
 # Disassociation Energy
 JThermodynamic
