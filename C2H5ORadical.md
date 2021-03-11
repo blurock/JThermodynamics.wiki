@@ -102,7 +102,7 @@ __JThermodynamic Contribution Summary__
 | :--------------------- :| --------- | ------ | -------------|  -------------|  -------------| 
 | COH-Bend                      | -1    |  1200.0 |  -0.04   | -0.21  | -1.78 |
 | OH-StretchOnCarbon            | -1    |  3100.0 |  -0.00   | -0.00  | -1.00 |
-| Total                         |       |         |  -0.40   | -0.21  | -2.78 |
+| Total                         |       |         |  -0.04   | -0.21  | -2.78 |
 
 <pre>
 liste des vibrations qui apparaissent par difference avec la molecule modele.
@@ -158,9 +158,11 @@ H298: -52.10 S298:   0.00
 __Enthalpy__
 |                | Benson | Disassoc |H-Radical |  total |
 |--------------- |:-------:|:------:|:------:|:------:|
-| TherGas        | 69.53   | 98.5 | -52.10  | -9.631   |
-| JThermodynamics| 69.53    | 98.5 | -52.10  | -9.82    |
+| TherGas        | -56.031   | 98.5 | -52.10  | -9.631   |
+| JThermodynamics| -56.22    | 98.5 | -52.10  | -9.82    |
 | Difference     | -0.189    |  0.0 |   0.0   |  -0.189  |
+
+* Value internally from TherGas: -56.0309982
 
 * JThermodynamics:  -4.03
 * TherGas:          -3.93
@@ -169,9 +171,31 @@ __Enthalpy__
 __Entropy__
 |                | Benson   | Symmetry | Vibration | Spin | total |
 |--------------- |:--------:|:-------:|:-------:|:--------:|:-------:|
-| JThermodynamics| 69.53    |  -2.98  | -1.78   |  1.38    |  65.453 |
-| TherGas        | 69.833   |  -2.98  | -1.78   |  1.38    | 66.15   |
+| JThermodynamics| 69.53    |  -2.98  | -0.04   |  1.38    |  65.453 |
+| TherGas        | 69.833   |  -2.98  | -0.04   |  1.38    | 66.15   |
+|TherGasoutput   | 67.650   |  0.000  |  0.00   | 1.377    | 
 | Difference     |  0.303   |  0.00   |  0.00   |  0.00    |   0.303 |
+
+<pre>
+Spin                 0.693147182       1.37728345                             
+  Optical               0.00000000       0.00000000                             
+   Translation         -6.59367070E-02 -0.131016240                             
+
+  Symmetry              0.00000000       0.00000000                             
+  iwgr,iwgm, 3*alog(iwgr*1./iwgm) =          45          46  -6.59367070E-02    
+  isymm,isymr,nintm, nintr           1           1           3           3      
+  alog(isymm*nintm*1./(isymr*nintr))                                            
+    0.00000000                                                                  
+  ds0c=               0.627210498                                               
+  ds0f=                0.00000000                                               
+  r=                   1.98699999                                               
+  ds0c=r*ds0c+ds0f=    1.24626720                                               
+  qf=   0.349858016                                                             
+  s0f=    4.61284685                                                            
+  ---------- trad --------                                                      
+</pre>
+Value internally from TherGas: 67.6500549
+
 
 * JThermodynamics: 68.69 
 * TherGas:  64.54   
