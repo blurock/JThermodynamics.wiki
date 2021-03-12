@@ -177,25 +177,66 @@ __Entropy__
 | Difference     |  0.303   |  0.00   |  0.00   |  0.00    |   0.303 |
 
 <pre>
-Spin                 0.693147182       1.37728345                             
-  Optical               0.00000000       0.00000000                             
-   Translation         -6.59367070E-02 -0.131016240                             
-
-  Symmetry              0.00000000       0.00000000                             
+================== bensn =====================                                
+   -56.0309982       67.6500549       15.3500004       19.1399994       22.52000
+  ================== bensn =====================                                
+ 
+ ======= barpot ===========                                                    
+  ds0f:entropie de rotation libre    0.00000000                                 
+  qf:fonction de partition          0.349858016                                 
+  isig,ired                                  1  0.944449365                     
+  qf=(3.6/isig)*(ired/100.)**0.5                                                
+  isig,isig1,isig2,ired                      1           1           1          
+  ired                              0.944449365                                 
+  v(i):barriere de potentiel de i:   1.00000000       0.00000000       0.0000000
+  0=valeur de barriere non tabulee                                              
+  1=cas de resonance                                                            
+  2=rotation apparue dans le modele                                             
+  3=symetrie de 6                                                               
+  cas(i,2):nbre de rotations i                 2           0           0        
+  ======= barpot ===========                                                    
+  ---------- trrad --------                                                     
   iwgr,iwgm, 3*alog(iwgr*1./iwgm) =          45          46  -6.59367070E-02    
   isymm,isymr,nintm, nintr           1           1           3           3      
-  alog(isymm*nintm*1./(isymr*nintr))                                            
-    0.00000000                                                                  
-  ds0c=               0.627210498                                               
-  ds0f=                0.00000000                                               
-  r=                   1.98699999                                               
-  ds0c=r*ds0c+ds0f=    1.24626720                                               
-  qf=   0.349858016                                                             
-  s0f=    4.61284685                                                            
-  ---------- trad --------                                                      
-</pre>
-Value internally from TherGas: 67.6500549
 
+  Spin           0.693147182       1.37728345                                   
+  Optical         0.00000000       0.00000000                                   
+  Translation    -6.59367070E-02 -0.131016240                                   
+  Symmetry        0.00000000       0.00000000                                   
+  Symmetry(RH/R)+Translation+Optical(R/RH)   0.627210498                        
+  (entropie de rotation libre) ds0f=          0.00000000                        
+  r=                                          1.98699999                        
+  R*(Symmetry(RH/R)+Trans+Opt(R/RH))+Rotation                                   
+  ds0c=r*ds0c+ds0f=    1.24626720                                               
+  fonction de partition (qf) =   0.349858016                                    
+  entropie de rotation libre (s0f) =    4.61284685 
+===========moldat =========                                                   
+  ds0r(nel)=ds0c(nel)+ds0v+ds0b                                                 
+  ds0r,ds0c,ds0v,ds0b  -3.10101008       5.00142806E-26   1.24626720      -4.107
+  ===========moldat =========                                                   
+                               
+</pre>
+3 R ln (MR./MRH) = 3/2 * (1.987) ln(17/18) = 3/2 * (1.987) (0.05716) = 3/2 * (.11357) 
+
+Value internally from TherGas: 67.6500549
+Difference from final value:  67.6500549 - 64.54 = -3.11
+
+  Spin          1.37728345                                   
+  Optical       0.00000000                                   
+  Translation  -0.131016240 
+  Rotation:     0.00000000  
+  Sum:          1.24626720
+
+3.11 +1.246= 4.356
+
+4.467-4.61284685= 0.057153
+ln (I(OH)*I(c2h5))/I(OH)+I(c2h5)) = ln(1*17/(1+17)) = ln (0.944449365) = 0.05716
+
+
+
+
+
+                               
 
 * JThermodynamics: 68.69 
 * TherGas:  64.54   
