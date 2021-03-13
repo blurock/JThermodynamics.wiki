@@ -230,6 +230,7 @@ Difference from final value:  67.6500549 - 64.54 = -3.11
 
 3.11 +1.246= 4.356
 ==========================
+
 s0f= 4.67 - ln (I(OH)*I(c2h5))/I(OH)+I(c2h5))
 Table A.18
 I(OH) = 1.0
@@ -240,25 +241,39 @@ barpot: s0f=4.67+alog(ired)   0.944449365       4.61284685
 ==========================
 Table A.18
 ∞-OH     Qf(300) = 6.2    S(300)=4.6
+Irot
 ==========================
 table A.19   
 ch3--oh   V=1.1
 V=1  V/RT=1000/(300)(2)=1.6  1/Qf=0.16
 
 qf:fonction de partition          0.349858016                                 
-isig,ired                                  1  0.944449365                     
-qf=(3.6/isig)*(ired/100.)**0.5 
-qftk=qf*(temp**0.5)  = 6.03948
+isig,ired                         1  0.944449365   
+                  
 
 qfinv=1/qftk
 1/6.03948 = 0.165577024
 calscp:v(i,mol),qfinv,ds   1.00000000      0.165577024      0.306648940 
 qf:fonction de partition          0.349858016
 1/qf=2.8
+
+
+From Program: 
+qf=(3.6/isig)*(ired/100.)**0.5           0.349858016
+qftk=qf*(temp**0.5)                      6.03948
+Qf(300)    6.2        table A.18
+
+Benson:               (Ben)    67.6500549
+Symmetry              (Symm)    0.0000000
+Spin                  (Spin)    1.37728345     R ln(2)
+Translation           (Trans)  -0.131016240    3 R ln(M(R)/M(RH))
+Rotation:             (Rot)     0.00000000
+internal rotation:    (Irot)    4.61284685     4.67 - ln (I(OH)*I(c2h5))/I(OH)+I(c2h5)) 
+Barrier               (Bar)     0.306648940    V=1.0  1/Qf=0.165577024
+
+Ben        + Symm      + Spin       + Bar         - Irot       + trans
+67.6500549 + 0.0000000 + 1.37728345 + 0.306648940 - 4.61284685 + (-0.131016240)
 </pre>
-
-
-                               
 
 * JThermodynamics: 68.69 
 * TherGas:  64.54   
