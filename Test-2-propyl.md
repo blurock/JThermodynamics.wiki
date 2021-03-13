@@ -109,12 +109,12 @@ __JThermodynamic Contribution Summary__
 | Vibration |  Count | Frequency | Entropy | Cp(300) | Cp(1500) |
 | :--------------------------- :| ---- | ------- | -------------|  -------------|  -------------| 
 | CCHSecondary-Bend             | 1    |  1150.0 |  0.04   | 0.24  | 1.80 |
-| CCHSecondary(op)-Bend         | 1    |  700.   |  0.04   | 0.24  | 1.80 |
+| CCHSecondary(op)-Bend         | 1    |  700.   |  0.24   | 0.24  | 1.80 |
 | CCHSecondary(tw)-Bend         | -2   |  1150.0 | -0.09   | -0.49 | -3.59 |
 | CHH-Bend                      | -1   | 1450.0  | -0.01   | -0.09 | -1.69 |
 | CCHSecondary(rk)-Bend         | -1   |  700.0  | -0.24   | -0.84 | -1.91 |
-| CH-Stretch                    | -2+1 |  700.0  | -0.24   | -0.84 | -1.91 |
-| Total                         |      |         | -0.50   | -1.78 | -5.47 |
+| CH-Stretch                    | -2+1 |  700.0  | -0.00   | -0.84 | -1.91 |
+| Total                         |      |         | -0.06   | -1.78 | -5.47 |
 
 <pre>
               bends             nombre   frequence  
