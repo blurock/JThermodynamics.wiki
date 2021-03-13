@@ -262,17 +262,28 @@ From Program:
 qf=(3.6/isig)*(ired/100.)**0.5           0.349858016
 qftk=qf*(temp**0.5)                      6.03948
 Qf(300)    6.2        table A.18
+1/Qf = 
 
-Benson:               (Ben)    67.6500549
+Benson:               (Ben)    67.6500549      Benson - 2 ln(symmetry)
 Symmetry              (Symm)    0.0000000
 Spin                  (Spin)    1.37728345     R ln(2)
 Translation           (Trans)  -0.131016240    3 R ln(M(R)/M(RH))
 Rotation:             (Rot)     0.00000000
 internal rotation:    (Irot)    4.61284685     4.67 - ln (I(OH)*I(c2h5))/I(OH)+I(c2h5)) 
+Vibration             (Vib)     0.0424609147  
 Barrier               (Bar)     0.306648940    V=1.0  1/Qf=0.165577024
+Barrier               (Bar)     0.303271294    V=1.0  1/Qf=0.0.165024146
 
-Ben        + Symm      + Spin       + Bar         - Irot       + trans
-67.6500549 + 0.0000000 + 1.37728345 + 0.306648940 - 4.61284685 + (-0.131016240)
+Ben        + Symm      + Spin       + Vibration   + Bar         - Irot       + trans
+67.6500549 + 0.0000000 + 1.37728345 + 0.04246091  + 0.306648940 - 4.61284685 + (-0.131016240) = 64.6325
+67.6500549 + 0.0000000 + 1.37728345 + 0.04246091  + 0.303271294 - 4.61284685 + (-0.131016240) = 
+
+ds0r,ds0c,ds0v,ds0b                                                           
+   -3.10576916       1.24626720      -4.24609147E-02  -4.30957556 
+1.24626 = Spin + translation + optical + rotation
+-4.24609147E-02 = vibration
+-4.30957556 = Bar + Irot
+67.6500549-3.10576916 = 64.544285
 </pre>
 
 * JThermodynamics: 68.69 
