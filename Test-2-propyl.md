@@ -1,5 +1,5 @@
 Isobutane
-* [TherGas](TherGas-2-propyl)
+* [TherGas](TherGas-2-propyl)  [(Vibrations) ](TherGas-2-propy-vib)
 * [JThermodynamics](JThermodynamics-2-propyl)
 
 
