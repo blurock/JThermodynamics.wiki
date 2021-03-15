@@ -168,14 +168,30 @@ __Enthalpy__
 __Entropy__
 |                | Benson   | Symmetry| Vibration |Translation| Spin   | total |
 |--------------- |:--------:|:-------:|:---------:|:---------:|:------:|:------:|
-| JThermodynamics| 70.230   |  -2.98  | -0.06     |  -0.137040392   |   1.37728345    |  66.85 |
-| TherGas        | 70.203   |  -2.98  | -0.06     | -0.137040392   |  1.37728345     |  66.823 |
+| JThermodynamics| 70.230   |  -5.7431 | -0.06     |  -0.137040392   |   1.37728345    |  65.667 |
+| TherGas        | 70.203   |  -5.7431| -0.06     | -0.137040392   |  1.37728345     |  65.64 |
 | Difference     |  0.027   |  0.00   |  0.00     |  0.00    |  0.00    | 0.027   |
 
 * JThermodynamics: 66.85 
-* TherGas: 66.823   
+* TherGas: 66.63   
 * 
 * TherGas(calc) - TherGas(from program) =  66.823 -  66.63  = 0.193
+
+<pre>
+Benson:               (Ben)    64.4598312      Benson - 2 ln(symmetry) = 70.262 - 5.803
+Symmetry              (Symm)    0.0000000      
+Spin                  (Spin)    1.37728345     R ln(2)
+Translation           (Trans)  -0.137040392    3 R ln(M(R)/M(RH))
+Rotation:             (Rot)     0.00000000
+internal rotation:    (Irot)    0.00000000     4.67 - ln (I(OH)*I(c2h5))/I(OH)+I(c2h5)) 
+Vibration             (Vib)     -0.0690606 
+Barrier               (Bar)     1.000000000    V=1.0  1/Qf=0.165577024
+Barrier               (Bar)     0.303271294    V=1.0  1/Qf=0.0.165024146
+
+Ben        + Symm      + Spin       + Vibration   + Bar         - Irot       + trans
+64.4598312 + 0.0000000 + 1.37728345 - 0.0.069060  + 1.000000000 - 0.00000000 + (-0.137040392) = 66.6310
+
+</pre>
 
 3 R ln(RH/R.) = 3 (1.98) ln(43.1/44.1) = 0.136 
 
