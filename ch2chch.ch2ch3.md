@@ -106,16 +106,16 @@ Total entropy symmetry contribution for radical -2.18
 
 ### Vibrations that cancel out
 <pre>
-BensonThermodynamicBase:	Reference: 'Correction:  CCC-ResonantSecondaryBend: 420.0	 Count=1.0'
-H298:   0.00 S298:   0.70 [  300.0,  1.43] [  400.0,  1.65] [  500.0,  1.76] [  600.0,  1.83] [  800.0,  1.89] [ 1000.0,  1.93] [ 1500.0,  1.96]
-BensonThermodynamicBase:	Reference: 'Correction:  CCC-ResonantSecondaryResonantBend: 420.0	 Count=-1.0'
-H298:   0.00 S298:  -0.70 [  300.0, -1.43] [  400.0, -1.65] [  500.0, -1.76] [  600.0, -1.83] [  800.0, -1.89] [ 1000.0, -1.93] [ 1500.0, -1.96]
 
 
 
 </pre>
 
 Those that have a contribution
+BensonThermodynamicBase:	Reference: 'Correction:  CCC-ResonantSecondaryBend: 420.0	 Count=1.0'
+H298:   0.00 S298:   0.70 [  300.0,  1.43] [  400.0,  1.65] [  500.0,  1.76] [  600.0,  1.83] [  800.0,  1.89] [ 1000.0,  1.93] [ 1500.0,  1.96]
+BensonThermodynamicBase:	Reference: 'Correction:  CCC-ResonantSecondaryResonantBend: 420.0	 Count=-1.0'
+H298:   0.00 S298:  -0.70 [  300.0, -1.43] [  400.0, -1.65] [  500.0, -1.76] [  600.0, -1.83] [  800.0, -1.89] [ 1000.0, -1.93] [ 1500.0, -1.96]
 BensonThermodynamicBase:	Reference: 'Correction:  C.C-ResonantSecondaryStretch: 1300.0	 Count=1.0'
 H298:   0.00 S298:   0.02 [  300.0,  0.15] [  400.0,  0.41] [  500.0,  0.69] [  600.0,  0.93] [  800.0,  1.28] [ 1000.0,  1.49] [ 1500.0,  1.75]
 BensonThermodynamicBase:	Reference: 'Correction:  CC-ResonantSecondaryStretch: 1000.0	 Count=-1.0'
@@ -149,30 +149,36 @@ H298:   0.00 S298:  -0.01 [  300.0, -0.09] [  400.0, -0.30] [  500.0, -0.55] [  
 __JThermodynamic Contribution Summary__
 | Vibration |  Count | Frequency | Entropy | Cp(300) | Cp(1500) |
 | :--------------------- :| --------- | ------ | -------------|  -------------|  -------------| 
-| C.C-ResonantSecondaryStretch    | 1     |  1300.0 |  0.02    | 0.15  | 1.75 |
-| CC-ResonantSecondaryStretch     | -1    |  1000.0 |  -0.08   | -0.38  | -1.84 |
-| CCHSecondary(op)-Bend:          | 2-1   |  700.0  |  0.49 [  300.0,  1.67] [  400.0,  2.40] [  500.0,  2.86] [  600.0,  3.16] [  800.0,  3.49] [ 1000.0,  3.65] [ 1500.0,  3.83]  | -0.00  | -1.00 |
-| CCHSecondary(rk)-Bend           | -2+1  |  700.0  |  -0.00   | -0.00  | -1.00 |
-| CCHSecondary(tw)-Bend           | -4+2  |  1150.0 |  -0.00   | -0.00  | -1.00 |
-| CCHSecondary-Bend               | 2-1   |  1150.0 |  -0.00   | -0.00  | -1.00 |
-| CH-Stretch-RadicalCompC.H       | 1     |  3100.0 |  -0.00   | -0.00  | -1.00 |
-| CH-Stretch                      | -2    |  3100.0 |  -0.00   | -0.00  | -1.00 |
-| CHH-Bend                        | 1     |  1450.0 |  -0.00   | -0.00  | -1.00 |
-| Total                           |       |         |  -0.04   | -0.21  | -2.78 |
+  | CCC-ResonantSecondaryBend         | 1      |  420 |         |       |      |
+  | CCC-ResonantSecondaryResonantBend | -1     |  420 |         |       |      |
+  | C.C-ResonantSecondaryStretch    | 1     |  1300.0 |  0.02    |  0.15  | 1.75 |
+  | CC-ResonantSecondaryStretch     | -1    |  1000.0 |  -0.08   | -0.38  | -1.84 |
+  | CCHSecondary(op)-Bend:          | 2-1   |  700.0  |  0.49    |  1.67  | 3.83 |
+  | CCHSecondary(rk)-Bend           | -2+1  |  700.0  |  -0.24   | -0.84  | -1.91 |
+  | CCHSecondary(tw)-Bend           | -4+2  |  1150.0 |  -0.09   | -0.49  | -3.59 |
+  | CCHSecondary-Bend               | 2-1   |  1150.0 |   0.09   |  0.49  |  3.59 |
+  | CH-Stretch                      | -1    |  3100.0 |  -0.00   | -0.00  | -1.00 |
+  | CHH-Bend                        | -1    |  1450.0 |  -0.01   | -0.09  | -1.69 |
+| Total                           |       |         |   0.14   |        |       |
 
 <pre>
-liste des vibrations qui apparaissent par difference avec la molecule modele.
- ----------------------------------------------------------------------------
-
-
               bends             nombre   frequence  
               -----             ------   ---------  
-   ( o    /  c    /  h  )         -1       1200     
+   ( c   ./  c    /  c  )          1        420     
+   ( c    /  c    /  h  )          1       1150     
+   ( c   ./  c    /  h  )op        1        700     
+   ( c    /  c    /  c  )         -1        420     
+   ( c    /  c    /  h  )tw       -2       1150     
+   ( c    /  h    /  h  )         -1       1450     
+   ( c    /  c    /  h  )rk       -1        700     
 
 
        stretches        nombre   frequence  
        ---------        ------   ---------  
-   ( o    /  h  )         -1       3100 
+   ( c    /  h  )         -1       3100 
+   ( c    /  c  )         -1       1000 
+   ( c   ./  c  )          1       1300 
+
 
 </pre>
 # Torsion
@@ -183,7 +189,8 @@ liste des vibrations qui apparaissent par difference avec la molecule modele.
    
      rotation         modele      radical  
      --------         ------      -------  
-    o    /  c            -1           0    
+    c    /  c            -1         157    
+    c    /  c            -1          -1    
 
 </pre>
 
@@ -192,16 +199,16 @@ liste des vibrations qui apparaissent par difference avec la molecule modele.
 # Disassociation Energy
 JThermodynamic
 <pre>
-BensonThermodynamicBase:	Reference: 'Disassociation Energy From: o/c2h5'
-H298: 104.20 S298:   0.00
+BensonThermodynamicBase:	Reference: 'Disassociation Energy From: ch2//ch/ch(ch3)'
+H298:  83.60 S298:   0.00
 </pre>
 TherGas
 <pre>
-Modele retenu :
- o/c2h5                       104.2   1.0
+ Modele retenu :
+ ch2//ch/ch(ch3)               83.6   1.3
  Valeur d'energie de dissociation retenue
  tab = -1 indique que le radical est tabule
-     edl =104.2   tab = -1
+     edl = 83.6   tab = -1
  </pre>
 
 # Radial
@@ -214,21 +221,21 @@ H298: -52.10 S298:   0.00
 __Enthalpy__
 |                | Benson | Disassoc |H-Radical |  total |
 |--------------- |:-------:|:------:|:------:|:------:|
-| TherGas        | -56.031   | 98.5 | -52.10  | -9.631   |
-| JThermodynamics| -56.22    | 98.5 | -52.10  | -9.82    |
-| Difference     | -0.189    |  0.0 |   0.0   |  -0.189  |
+| TherGas        | -5.049    | 98.5 | -52.10  |   41.351 |
+| JThermodynamics| -5.35     | 98.5 | -52.10  |    41.05 |
+| Difference     | -0.301    |  0.0 |   0.0   |  -0.301  |
 
 * Value internally from TherGas: -56.0309982
 
-* JThermodynamics:  -4.03
-* TherGas:          -3.93
-* -4.03-(-3.93)= 0.1
+* JThermodynamics:  41.05
+* TherGas:          41.351
+* 
 
 __Entropy__
 |                | Benson   | Symmetry | Vibration | Spin | total |
 |--------------- |:--------:|:-------:|:-------:|:--------:|:-------:|
-| JThermodynamics| 69.53    |  -2.98  | -0.04   |  1.38    |  65.453 |
-| TherGas        | 69.833   |  -2.98  | -0.04   |  1.38    | 66.15   |
+| JThermodynamics| 79.59    |  -2.18  |  0.14   |  1.38    |  65.453 |
+| TherGas        | 84.408   |  -2.18  |  0.14   |  1.38    |  66.15  |
 |TherGasoutput   | 67.650   |  0.000  |  0.00   | 1.377    | 
 | Difference     |  0.303   |  0.00   |  0.00   |  0.00    |   0.303 |
 
