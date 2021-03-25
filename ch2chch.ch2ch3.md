@@ -52,6 +52,11 @@ __TherGas__
 | c-(h)/2-(c)/2     | 1    | -4.930    |  9.357    | 5.47  |
 | Total             |      | -5.049    | 84.408    | 26.14 |
 
+  ================== bensn =====================                                
+   -5.04899931       82.2250595       26.1399994       33.0400009       39.29000
+  ================== bensn =====================                                
+
+Ben - R ln 3 = 82.22505 = 80.0421
 <pre>
 BensonThermodynamicBase(c-(c/d)-(c)-(h)/2):	Reference: 'Benson20210129'
 H298:  -5.48 S298:  13.26 [  300.0,  3.98] [  400.0,  5.00] [  500.0,  5.94] [  600.0,  6.73] [  800.0,  8.03] [ 1000.0,  8.98] [ 1500.0, 10.56]
@@ -104,14 +109,8 @@ Total entropy symmetry contribution for radical -2.18
 
 ## JThermodynamics 
 
-### Vibrations that cancel out
+### Those that have a contribution
 <pre>
-
-
-
-</pre>
-
-Those that have a contribution
 BensonThermodynamicBase:	Reference: 'Correction:  CCC-ResonantSecondaryBend: 420.0	 Count=1.0'
 H298:   0.00 S298:   0.70 [  300.0,  1.43] [  400.0,  1.65] [  500.0,  1.76] [  600.0,  1.83] [  800.0,  1.89] [ 1000.0,  1.93] [ 1500.0,  1.96]
 BensonThermodynamicBase:	Reference: 'Correction:  CCC-ResonantSecondaryResonantBend: 420.0	 Count=-1.0'
@@ -142,35 +141,33 @@ BensonThermodynamicBase:	Reference: 'Correction:  CH-Stretch: 3100.0	 Count=-2.0
 H298:   0.00 S298:  -0.00 [  300.0, -0.00] [  400.0, -0.01] [  500.0, -0.04] [  600.0, -0.13] [  800.0, -0.47] [ 1000.0, -0.93] [ 1500.0, -1.99]
 BensonThermodynamicBase:	Reference: 'Correction:  CHH-Bend: 1450.0	 Count=-1.0'
 H298:   0.00 S298:  -0.01 [  300.0, -0.09] [  400.0, -0.30] [  500.0, -0.55] [  600.0, -0.79] [  800.0, -1.16] [ 1000.0, -1.40] [ 1500.0, -1.69]
-
-<pre>
-
 </pre>
 __JThermodynamic Contribution Summary__
 | Vibration |  Count | Frequency | Entropy | Cp(300) | Cp(1500) |
 | :--------------------- :| --------- | ------ | -------------|  -------------|  -------------| 
-  | CCC-ResonantSecondaryBend         | 1      |  420 |         |       |      |
-  | CCC-ResonantSecondaryResonantBend | -1     |  420 |         |       |      |
-  | C.C-ResonantSecondaryStretch    | 1     |  1300.0 |  0.02    |  0.15  | 1.75 |
-  | CC-ResonantSecondaryStretch     | -1    |  1000.0 |  -0.08   | -0.38  | -1.84 |
-  | CCHSecondary(op)-Bend:          | 2-1   |  700.0  |  0.49    |  1.67  | 3.83 |
-  | CCHSecondary(rk)-Bend           | -2+1  |  700.0  |  -0.24   | -0.84  | -1.91 |
-  | CCHSecondary(tw)-Bend           | -4+2  |  1150.0 |  -0.09   | -0.49  | -3.59 |
-  | CCHSecondary-Bend               | 2-1   |  1150.0 |   0.09   |  0.49  |  3.59 |
-  | CH-Stretch                      | -1    |  3100.0 |  -0.00   | -0.00  | -1.00 |
-  | CHH-Bend                        | -1    |  1450.0 |  -0.01   | -0.09  | -1.69 |
-| Total                           |       |         |   0.14   |        |       |
+  | CCC-ResonantSecondaryBend         | 1      |  420   |   0.70   |   1.43 |  1.96    |
+  | CCHSecondary-Bend                 | 2-1   |  1150.0 |   0.04   |  0.24  |  1.80 |
+  | CCHSecondary(op)-Bend:            | 2-1   |  700.0  |   0.24    | 0.84  |  1.91 |
+  | CCC-ResonantSecondaryResonantBend | -1     |  420   |  -0.70   |  -1.43 | -1.96    |
+  | CCHSecondary(tw)-Bend             | -4+2  |  1150.0 |  -0.09   | -0.49  | -3.59 |
+  | CHH-Bend                          | -1    |  1450.0 |  -0.01   | -0.09  | -1.69 |
+  | CCHSecondary(rk)-Bend             | -2+1  |  700.0  |  -0.24   | -0.84  | -1.91 |
+
+  | CH-Stretch                        | -1    |  3100.0 |  -0.00   | -0.00  | -1.00 |
+  | CC-ResonantSecondaryStretch       | -1    |  1000.0 |  -0.08   | -0.38  | -1.84 |
+  | C.C-ResonantSecondaryStretch      | 1     |  1300.0 |   0.02    |  0.15  | 1.75 |
+  | Total                             |       |         |  -0.12   |        |       |
 
 <pre>
               bends             nombre   frequence  
               -----             ------   ---------  
-   ( c   ./  c    /  c  )          1        420     
-   ( c    /  c    /  h  )          1       1150     
-   ( c   ./  c    /  h  )op        1        700     
-   ( c    /  c    /  c  )         -1        420     
-   ( c    /  c    /  h  )tw       -2       1150     
-   ( c    /  h    /  h  )         -1       1450     
-   ( c    /  c    /  h  )rk       -1        700     
+   ( c   ./  c    /  c  )          1        420      1.43  0.89
+   ( c    /  c    /  h  )          1       1150      0.24  0.05
+   ( c   ./  c    /  h  )op        1        700      0.83  0.30
+   ( c    /  c    /  c  )         -1        420     -1.43 -0.89
+   ( c    /  c    /  h  )tw       -2       1150     -0.24 -0.05
+   ( c    /  h    /  h  )         -1       1450     -0.09 -0.01
+   ( c    /  c    /  h  )rk       -1        700     -0.83 -0.30
 
 
        stretches        nombre   frequence  
@@ -179,7 +176,15 @@ __JThermodynamic Contribution Summary__
    ( c    /  c  )         -1       1000 
    ( c   ./  c  )          1       1300 
 
-
+frequence  nbr  c0v  s0v
+    420      1  1.43  0.89
+   1150      1  0.24  0.05
+    700      1  0.83  0.30
+    420     -1  1.43  0.89
+   1150     -2  0.24  0.05
+   1450     -1  0.09  0.01
+    700     -1  0.83  0.30
+Total           0.09 -0.01 
 </pre>
 # Torsion
 
@@ -192,6 +197,11 @@ __JThermodynamic Contribution Summary__
     c    /  c            -1         157    
     c    /  c            -1          -1    
 
+etude des torsions.
+ -------------------
+     frequence  nbr  c0v  s0v
+ tor:          157   298.000000      0.758657753       2.13540816      -1.25511968       1.32767498    
+        157      1  1.89  2.58
 </pre>
 
 
@@ -218,153 +228,88 @@ H298: -52.10 S298:   0.00
 </pre>
 
 # totals
+================== bensn =====================
+  -5.04899931       82.2250595       26.1399994       33.0400009       39.2900009       44.6300
 __Enthalpy__
 |                | Benson | Disassoc |H-Radical |  total |
 |--------------- |:-------:|:------:|:------:|:------:|
-| TherGas        | -5.049    | 98.5 | -52.10  |   41.351 |
-| JThermodynamics| -5.35     | 98.5 | -52.10  |    41.05 |
-| Difference     | -0.301    |  0.0 |   0.0   |  -0.301  |
+| TherGas        | -5.049    | 83.6 | -52.10  |   26.451 |
+| JThermodynamics| -5.35     | 83.6 | -52.10  |   26.15 |
+| Difference     | -0.301    |  0.0 |   0.0   |   -0.301  |
 
 * Value internally from TherGas: -56.0309982
 
-* JThermodynamics:  41.05
-* TherGas:          41.351
+* JThermodynamics:  26.15
+* TherGas:          26.451 
+* From TherGas: 26.45 
 * 
 
 __Entropy__
 |                | Benson   | Symmetry | Vibration | Spin | total |
 |--------------- |:--------:|:-------:|:-------:|:--------:|:-------:|
 | JThermodynamics| 79.59    |  -2.18  |  0.14   |  1.38    |  65.453 |
-| TherGas        | 84.408   |  -2.18  |  0.14   |  1.38    |  66.15  |
+| TherGas        | 84.40   |  -2.18  |  0.14   |  1.38    |  66.15  |
 |TherGasoutput   | 67.650   |  0.000  |  0.00   | 1.377    | 
 | Difference     |  0.303   |  0.00   |  0.00   |  0.00    |   0.303 |
 
 <pre>
- ================== bensn =====================
-  -5.04899931       82.2250595       26.1399994       33.0400009       39.2900009       44.6300
-
+ 
  ======= barpot ===========                                                    
   ds0f:entropie de rotation libre    0.00000000                                 
-  qf:fonction de partition          0.349858016                                 
-  isig,ired                                  1  0.944449365                     
+  qf:fonction de partition           1.25669551                                 
+  isig,ired                                  1   12.1858292                     
+
   qf=(3.6/isig)*(ired/100.)**0.5                                                
   isig,isig1,isig2,ired                      1           1           1          
-  ired                              0.944449365                                 
-  v(i):barriere de potentiel de i:   1.00000000       0.00000000       0.0000000
+  ired                               12.1858292                                 
+  v(i):barriere de potentiel de i:   3.33349991      -1.00000000      -5.0000000
   0=valeur de barriere non tabulee                                              
   1=cas de resonance                                                            
   2=rotation apparue dans le modele                                             
   3=symetrie de 6                                                               
-  cas(i,2):nbre de rotations i                 2           0           0        
+  cas(i,2):nbre de rotations i                 1           4           4        
   ======= barpot ===========                                                    
-  ---------- trrad --------                                                     
-  iwgr,iwgm, 3*alog(iwgr*1./iwgm) =          45          46  -6.59367070E-02    
+   ---------- trrad --------                                                     
+  iwgr,iwgm, r*3*alog(iwgr*1./iwgm) =          69          70  -8.57714415E-02  
   isymm,isymr,nintm, nintr           1           1           3           3      
+  Spin             1.37728345                                                   
+  Optical          0.00000000                                                   
+  Translation     -8.57714415E-02                                               
+  Symmetry         0.00000000                                                   
+  Free Rotation    0.00000000                                                   
+  r=               1.98699999                                                   
+  internal sym             3                                                    
 
-  Spin           0.693147182       1.37728345                                   
-  Optical         0.00000000       0.00000000                                   
-  Translation    -6.59367070E-02 -0.131016240                                   
-  Symmetry        0.00000000       0.00000000                                   
-  Symmetry(RH/R)+Translation+Optical(R/RH)   0.627210498                        
-  (entropie de rotation libre) ds0f=          0.00000000                        
-  r=                                          1.98699999                        
-  R*(Symmetry(RH/R)+Trans+Opt(R/RH))+Rotation                                   
-  ds0c=r*ds0c+ds0f=    1.24626720                                               
-  fonction de partition (qf) =   0.349858016                                    
-  entropie de rotation libre (s0f) =    4.61284685 
-===========moldat =========                                                   
-  ds0r(nel)=ds0c(nel)+ds0v+ds0b                                                 
-  ds0r,ds0c,ds0v,ds0b  -3.10101008       5.00142806E-26   1.24626720      -4.107
+  external sym             1                                                    
+  optical sym              1                                                    
+  ---------- trad --------                                                      
+                     
   ===========moldat =========                                                   
-                               
-</pre>
-<pre>
-3 R ln (MR./MRH) = 3/2 * (1.987) ln(17/18) = 3/2 * (1.987) (0.05716) = 3/2 * (.11357) 
-
-Value internally from TherGas: 67.6500549
-Difference from final value:  67.6500549 - 64.54 = -3.11
-
-  Spin          1.37728345                                   
-  Optical       0.00000000                                   
-  Translation  -0.131016240 
-  Rotation:     0.00000000  
-  Sum:          1.24626720
-
-3.11 +1.246= 4.356
-==========================
-
-s0f= 4.67 - ln (I(OH)*I(c2h5))/I(OH)+I(c2h5))
-Table A.18
-I(OH) = 1.0
-I(c2h5)= 17
-4.67-4.61284685= 0.057153
-ln (I(OH)*I(c2h5))/I(OH)+I(c2h5)) = ln(1*17/(1+17)) = ln (0.944449365) = 0.05716
-barpot: s0f=4.67+alog(ired)   0.944449365       4.61284685 
-==========================
-Table A.18
-∞-OH     Qf(300) = 6.2    S(300)=4.6
-Irot
-==========================
-table A.19   
-ch3--oh   V=1.1
-V=1  V/RT=1000/(300)(2)=1.6  1/Qf=0.16
-
-qf:fonction de partition          0.349858016                                 
-isig,ired                         1  0.944449365   
-                  
-
-qfinv=1/qftk
-1/6.03948 = 0.165577024
-calscp:v(i,mol),qfinv,ds   1.00000000      0.165577024      0.306648940 
-qf:fonction de partition          0.349858016
-1/qf=2.8
+  Vibration:      (Vib)       2.45196533                                        
+  Internal  Rotation (IRot)  -5.09587288                                        
+  Spin+translation+optical+rotation =    1.29151201                             
+  Total                      -1.35239553                                        
+  ===========moldat =========                                                   
 
 
-From Program: 
-qf=(3.6/isig)*(ired/100.)**0.5           0.349858016
-qftk=qf*(temp**0.5)                      6.03948
-Qf(300)    6.2        table A.18
-1/Qf = 
-
-Benson:               (Ben)    67.6500549      Benson - 2 ln(symmetry)
-Symmetry              (Symm)    0.0000000
-Spin                  (Spin)    1.37728345     R ln(2)
+Benson:               (Ben)    82.2250595    Ben - R ln(sym)
+Symmetry              (Symm)   0.0000000
+Spin                  (Spin)    2.1829         R ln(3)
 Translation           (Trans)  -0.131016240    3 R ln(M(R)/M(RH))
-Rotation:             (Rot)     0.00000000
-internal rotation:    (Irot)    4.61284685     4.67 - ln (I(OH)*I(c2h5))/I(OH)+I(c2h5)) 
-Vibration             (Vib)     0.0424609147  
-Barrier               (Bar)     0.306648940    V=1.0  1/Qf=0.165577024
-Barrier               (Bar)     0.303271294    V=1.0  1/Qf=0.0.165024146
+Rotation:             (Rot)    
+internal rotation:    (Irot)   -5.09587288     4.67 - ln (I(OH)*I(c2h5))/I(OH)+I(c2h5)) 
+Vibration             (Vib)    2.45196533 
+Barrier               (Bar)                    V=1.0  1/Qf=0.165577024
+Barrier               (Bar)                    V=1.0  1/Qf=0.0.165024146
+
+Spin + translation + optical + rotation = 1.29151201
 
 Ben        + Symm      + Spin       + Vibration   + Bar         - Irot       + trans
-67.6500549 + 0.0000000 + 1.37728345 + 0.04246091  + 0.306648940 - 4.61284685 + (-0.131016240) = 64.6325
-67.6500549 + 0.0000000 + 1.37728345 + 0.04246091  + 0.303271294 - 4.61284685 + (-0.131016240) = 
+82.2250595  + 0.0000000 + 1.37728345 + 2.45196533  +  0.0000000 -5.09587288 + (-0.131016240) = 
+82.2250595-1.35239553=80.872
 
-ds0r,ds0c,ds0v,ds0b                                                           
-   -3.10576916       1.24626720      -4.24609147E-02  -4.30957556 
-1.24626 = Spin + translation + optical + rotation
--4.24609147E-02 = vibration
--4.30957556 = Bar + Irot
-67.6500549-3.10576916 = 64.544285
+S 298: 80.86 from computed output
 </pre>
-
-* JThermodynamics: 68.69 
-* TherGas:  64.54   
-* 
-* TherGas(calc) - TherGas(from program) =  66.15 -  64.54  = 1.61
-* 3 R ln(RH/R.) = 3 (1.9872) ln(45.07/46.07) = -0.130 
-* 66.15 - 0.130 = 66.02
-* 66.02 - 64.54 = 1.48
-
-
-From p48 from thesis
-Sr = 67.5 (tabulated ch2h5oh) + Rln(2/3) + Rln2 -4.3 + 3 R ln(45/46)
-
-HO-inf: 4.6 cal/mol/K
-Barrier = ho-ch3 V=1 kcal/mol from Table A-19
-V/RT = 1000/2x300 = 1.6 = Sf-Sh = 0.3 cal/mol   value of 1/Qf (Table 
-
-
 
 __Cp300__
 |                | Benson | 
